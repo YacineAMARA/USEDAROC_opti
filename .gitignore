@@ -1,0 +1,56 @@
+# ========================
+# KiCad 9 - fichiers temporaires
+# ========================
+
+*.bak
+*.tmp
+*.temp
+*.old
+*.orig
+*.swp
+
+# Fichiers utilisateurs (ne pas versionner)
+*.kicad_prl
+*.kicad_pro.user
+
+# Cache et fichiers générés
+_fp-info-cache
+*-cache.lib
+*-rescue.kicad_sch
+*-save.kicad_sch
+
+# Fichiers de sauvegarde auto
+_autosave-*
+
+# ========================
+# Exports & fabrication
+# ========================
+
+# Gerbers / perçage
+*.gbr
+*.drl
+*.pos
+*.cmp
+*.net
+*.step
+*.stp
+
+# Dossiers de sortie
+production/
+gerbers/
+exports/
+
+# ========================
+# OS / IDE
+# ========================
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ========================
+# Scripts / logs
+# ========================
+
+*.log
